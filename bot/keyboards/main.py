@@ -1,18 +1,18 @@
-from aiogram.types import ReplyKeyboardMarkup, KeyboardButton, InlineKeyboardMarkup, InlineKeyboardButton
+﻿from aiogram.types import ReplyKeyboardMarkup, KeyboardButton, InlineKeyboardMarkup, InlineKeyboardButton
 from aiogram.utils.keyboard import ReplyKeyboardBuilder, InlineKeyboardBuilder
 
 
 def get_main_keyboard() -> ReplyKeyboardMarkup:
-    """Главная клавиатура"""
+    """Р“Р»Р°РІРЅР°СЏ РєР»Р°РІРёР°С‚СѓСЂР°"""
     builder = ReplyKeyboardBuilder()
 
     buttons = [
-        KeyboardButton(text="💰 Транзакции"),
-        KeyboardButton(text="👨‍👩‍👧‍👦 Семья"),
-        KeyboardButton(text="🎯 Цели"),
-        KeyboardButton(text="📊 Аналитика"),
-        KeyboardButton(text="🤖 AI Советы"),
-        KeyboardButton(text="⚙️ Настройки")
+        KeyboardButton(text="рџ’° РўСЂР°РЅР·Р°РєС†РёРё"),
+        KeyboardButton(text="рџ‘ЁвЂЌрџ‘©вЂЌрџ‘§вЂЌрџ‘¦ РЎРµРјСЊСЏ"),
+        KeyboardButton(text="рџЋЇ Р¦РµР»Рё"),
+        KeyboardButton(text="рџ“Љ РђРЅР°Р»РёС‚РёРєР°"),
+        KeyboardButton(text="рџ¤– AI РЎРѕРІРµС‚С‹"),
+        KeyboardButton(text="вљ™пёЏ РќР°СЃС‚СЂРѕР№РєРё")
     ]
 
     for button in buttons:
@@ -23,16 +23,16 @@ def get_main_keyboard() -> ReplyKeyboardMarkup:
 
 
 def get_transactions_keyboard() -> ReplyKeyboardMarkup:
-    """Клавиатура для транзакций"""
+    """РљР»Р°РІРёР°С‚СѓСЂР° РґР»СЏ С‚СЂР°РЅР·Р°РєС†РёР№"""
     builder = ReplyKeyboardBuilder()
 
     buttons = [
-        KeyboardButton(text="💵 Добавить доход"),
-        KeyboardButton(text="💸 Добавить расход"),
-        KeyboardButton(text="📋 История операций"),
-        KeyboardButton(text="📂 Категории"),
-        KeyboardButton(text="🔄 Регулярные платежи"),
-        KeyboardButton(text="🔙 Назад")
+        KeyboardButton(text="рџ’µ Р”РѕР±Р°РІРёС‚СЊ РґРѕС…РѕРґ"),
+        KeyboardButton(text="рџ’ё Р”РѕР±Р°РІРёС‚СЊ СЂР°СЃС…РѕРґ"),
+        KeyboardButton(text="рџ“‹ РСЃС‚РѕСЂРёСЏ РѕРїРµСЂР°С†РёР№"),
+        KeyboardButton(text="рџ“‚ РљР°С‚РµРіРѕСЂРёРё"),
+        KeyboardButton(text="рџ”„ Р РµРіСѓР»СЏСЂРЅС‹Рµ РїР»Р°С‚РµР¶Рё"),
+        KeyboardButton(text="рџ”™ РќР°Р·Р°Рґ")
     ]
 
     for button in buttons:
@@ -43,16 +43,16 @@ def get_transactions_keyboard() -> ReplyKeyboardMarkup:
 
 
 def get_family_keyboard() -> ReplyKeyboardMarkup:
-    """Клавиатура для семьи"""
+    """РљР»Р°РІРёР°С‚СѓСЂР° РґР»СЏ СЃРµРјСЊРё"""
     builder = ReplyKeyboardBuilder()
 
     buttons = [
-        KeyboardButton(text="👥 Участники"),
-        KeyboardButton(text="📊 Общий бюджет"),
-        KeyboardButton(text="👑 Права доступа"),
-        KeyboardButton(text="🏠 Создать семью"),
-        KeyboardButton(text="🔗 Присоединиться"),
-        KeyboardButton(text="🔙 Назад")
+        KeyboardButton(text="рџ‘Ґ РЈС‡Р°СЃС‚РЅРёРєРё"),
+        KeyboardButton(text="рџ“Љ РћР±С‰РёР№ Р±СЋРґР¶РµС‚"),
+        KeyboardButton(text="рџ‘‘ РџСЂР°РІР° РґРѕСЃС‚СѓРїР°"),
+        KeyboardButton(text="рџЏ  РЎРѕР·РґР°С‚СЊ СЃРµРјСЊСЋ"),
+        KeyboardButton(text="рџ”— РџСЂРёСЃРѕРµРґРёРЅРёС‚СЊСЃСЏ"),
+        KeyboardButton(text="рџ”™ РќР°Р·Р°Рґ")
     ]
 
     for button in buttons:
@@ -63,15 +63,15 @@ def get_family_keyboard() -> ReplyKeyboardMarkup:
 
 
 def get_goals_keyboard() -> ReplyKeyboardMarkup:
-    """Клавиатура для целей"""
+    """РљР»Р°РІРёР°С‚СѓСЂР° РґР»СЏ С†РµР»РµР№"""
     builder = ReplyKeyboardBuilder()
 
     buttons = [
-        KeyboardButton(text="🎯 Новую цель"),
-        KeyboardButton(text="📈 Мои цели"),
-        KeyboardButton(text="💰 Внести средства"),
-        KeyboardButton(text="🏆 Достижения"),
-        KeyboardButton(text="🔙 Назад")
+        KeyboardButton(text="рџЋЇ РќРѕРІСѓСЋ С†РµР»СЊ"),
+        KeyboardButton(text="рџ“€ РњРѕРё С†РµР»Рё"),
+        KeyboardButton(text="рџ’° Р’РЅРµСЃС‚Рё СЃСЂРµРґСЃС‚РІР°"),
+        KeyboardButton(text="рџЏ† Р”РѕСЃС‚РёР¶РµРЅРёСЏ"),
+        KeyboardButton(text="рџ”™ РќР°Р·Р°Рґ")
     ]
 
     for button in buttons:
@@ -82,16 +82,16 @@ def get_goals_keyboard() -> ReplyKeyboardMarkup:
 
 
 def get_analysis_keyboard() -> ReplyKeyboardMarkup:
-    """Клавиатура для аналитики"""
+    """РљР»Р°РІРёР°С‚СѓСЂР° РґР»СЏ Р°РЅР°Р»РёС‚РёРєРё"""
     builder = ReplyKeyboardBuilder()
 
     buttons = [
-        KeyboardButton(text="📅 Отчет за месяц"),
-        KeyboardButton(text="📊 Статистика"),
-        KeyboardButton(text="📈 Графики"),
-        KeyboardButton(text="🔮 Прогноз"),
-        KeyboardButton(text="📁 Экспорт"),
-        KeyboardButton(text="🔙 Назад")
+        KeyboardButton(text="рџ“… РћС‚С‡РµС‚ Р·Р° РјРµСЃСЏС†"),
+        KeyboardButton(text="рџ“Љ РЎС‚Р°С‚РёСЃС‚РёРєР°"),
+        KeyboardButton(text="рџ“€ Р“СЂР°С„РёРєРё"),
+        KeyboardButton(text="рџ”® РџСЂРѕРіРЅРѕР·"),
+        KeyboardButton(text="рџ“Ѓ Р­РєСЃРїРѕСЂС‚"),
+        KeyboardButton(text="рџ”™ РќР°Р·Р°Рґ")
     ]
 
     for button in buttons:
@@ -102,16 +102,16 @@ def get_analysis_keyboard() -> ReplyKeyboardMarkup:
 
 
 def get_ai_keyboard() -> ReplyKeyboardMarkup:
-    """Клавиатура для AI"""
+    """РљР»Р°РІРёР°С‚СѓСЂР° РґР»СЏ AI"""
     builder = ReplyKeyboardBuilder()
 
     buttons = [
-        KeyboardButton(text="💡 Получить совет"),
-        KeyboardButton(text="📊 Проанализировать"),
-        KeyboardButton(text="🎯 Помощь с целями"),
-        KeyboardButton(text="💰 Оптимизировать"),
-        KeyboardButton(text="📝 Задать вопрос"),
-        KeyboardButton(text="🔙 Назад")
+        KeyboardButton(text="рџ’Ў РџРѕР»СѓС‡РёС‚СЊ СЃРѕРІРµС‚"),
+        KeyboardButton(text="рџ“Љ РџСЂРѕР°РЅР°Р»РёР·РёСЂРѕРІР°С‚СЊ"),
+        KeyboardButton(text="рџЋЇ РџРѕРјРѕС‰СЊ СЃ С†РµР»СЏРјРё"),
+        KeyboardButton(text="рџ’° РћРїС‚РёРјРёР·РёСЂРѕРІР°С‚СЊ"),
+        KeyboardButton(text="рџ“ќ Р—Р°РґР°С‚СЊ РІРѕРїСЂРѕСЃ"),
+        KeyboardButton(text="рџ”™ РќР°Р·Р°Рґ")
     ]
 
     for button in buttons:
@@ -122,16 +122,16 @@ def get_ai_keyboard() -> ReplyKeyboardMarkup:
 
 
 def get_settings_keyboard() -> ReplyKeyboardMarkup:
-    """Клавиатура настроек"""
+    """РљР»Р°РІРёР°С‚СѓСЂР° РЅР°СЃС‚СЂРѕРµРє"""
     builder = ReplyKeyboardBuilder()
 
     buttons = [
-        KeyboardButton(text="🌍 Валюта"),
-        KeyboardButton(text="🔔 Уведомления"),
-        KeyboardButton(text="🎨 Тема"),
-        KeyboardButton(text="📊 Лимиты"),
-        KeyboardButton(text="🗑️ Очистить данные"),
-        KeyboardButton(text="🔙 Назад")
+        KeyboardButton(text="рџЊЌ Р’Р°Р»СЋС‚Р°"),
+        KeyboardButton(text="рџ”” РЈРІРµРґРѕРјР»РµРЅРёСЏ"),
+        KeyboardButton(text="рџЋЁ РўРµРјР°"),
+        KeyboardButton(text="рџ“Љ Р›РёРјРёС‚С‹"),
+        KeyboardButton(text="рџ—‘пёЏ РћС‡РёСЃС‚РёС‚СЊ РґР°РЅРЅС‹Рµ"),
+        KeyboardButton(text="рџ”™ РќР°Р·Р°Рґ")
     ]
 
     for button in buttons:
